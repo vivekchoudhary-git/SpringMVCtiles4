@@ -1,0 +1,18 @@
+                                                                        NOTES: MODEL ATTRIBUTE
+
+In the provided code, "log" is a model attribute name that is being used to pass the loginBean object to the view. 
+When you create a ModelAndView object and add attributes to it, 
+those attributes can be accessed in the view layer (e.g., JSP, Thymeleaf) using the names you specify.
+
+So, in this case, when the view (likely a JSP or Thymeleaf template) is rendered, it can access the loginBean object using the name "log".
+For example, in a JSP file, you might use JSTL (JavaServer Pages Standard Tag Library) or other means to access the attributes passed from the controller:
+
+
+<!-- Example usage in a JSP file -->
+<%@ taglib uri="http://java.sun.com/jsp/jstl/core" prefix="c" %>
+...
+<c:out value="${log.someProperty}" />
+
+
+
+Here, ${log.someProperty} would access a property of the loginBean object passed from the controller.

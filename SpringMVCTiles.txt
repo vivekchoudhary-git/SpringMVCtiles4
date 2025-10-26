@@ -1,0 +1,8 @@
+                                                                                         <!--     NOTES:
+
+The class attribute of the <bean> element specifies the Java class that will be instantiated for the bean. 
+In this case, it's org.springframework.orm.hibernate3.LocalSessionFactoryBean, which is a Spring-specific 
+implementation of the SessionFactory interface provided by Hibernate.
+
+The LocalSessionFactoryBean class is responsible for setting up a Hibernate SessionFactory instance within the Spring application context,
+ configuring it with data source, mapping resources, and other Hibernate properties. -->

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE tiles-definitions PUBLIC
+       "-//Apache Software Foundation//DTD Tiles Configuration 2.0//EN"
+       "http://tiles.apache.org/dtds/tiles-config_2_0.dtd">
+<tiles-definitions>
+
+<definition name="admin" template="/WEB-INF/jsp/admin/alayout.jsp">
+<put-attribute name="ah" value="/WEB-INF/jsp/admin/ah.jsp"></put-attribute>
+<put-attribute name="am" value="/WEB-INF/jsp/admin/am.jsp"></put-attribute>
+<put-attribute name="ab" value="/WEB-INF/jsp/admin/ab.jsp"></put-attribute>
+<put-attribute name="af" value="/WEB-INF/jsp/admin/af.jsp"></put-attribute>
+</definition>
+
+<definition name="loginn" extends="admin">
+<put-attribute name="ab" value="/WEB-INF/jsp/login/login.jsp"></put-attribute>
+<put-attribute name="am" value=""></put-attribute>
+</definition>
+
+<definition name="regg" extends="admin">
+<put-attribute name="ab" value=""></put-attribute>
+</definition>
+
+<definition name="error" extends="admin">
+<put-attribute name="ab" value=""></put-attribute>
+<put-attribute name="am" value="/WEB-INF/jsp/login/error.jsp"></put-attribute>
+</definition>
+
+<definition name="openReg" extends="admin">
+<put-attribute name="ab" value="/WEB-INF/jsp/reg/reg.jsp"></put-attribute>
+<put-attribute name="am" value=""></put-attribute>
+</definition>
+
+<definition name="regStatus" extends="admin">
+<put-attribute name="ab" value="/WEB-INF/jsp/reg/regA.jsp"></put-attribute>
+<put-attribute name="am" value=""></put-attribute>
+</definition>
+
+<definition name="regError" extends="admin">
+<put-attribute name="ab" value="/WEB-INF/jsp/reg/regE.jsp"></put-attribute>
+<put-attribute name="am" value=""></put-attribute>
+</definition>
+
+<definition name="viewRegg" extends="admin">
+<put-attribute name="ab" value="/WEB-INF/jsp/reg/viewReg.jsp"></put-attribute>
+<put-attribute name="am" value=""></put-attribute>
+</definition>
+
+<definition name="updateReg" extends="admin">
+<put-attribute name="ab" value="/WEB-INF/jsp/update/updateSelect.jsp"></put-attribute>
+<put-attribute name="am" value=""></put-attribute>
+</definition>
+
+<definition name="updateRev" extends="admin">
+<put-attribute name="ab" value="/WEB-INF/jsp/update/updateHere.jsp"></put-attribute>
+<put-attribute name="am" value=""></put-attribute>
+</definition>
+
+<definition name="updateStatus" extends="admin">
+<put-attribute name="ab" value="/WEB-INF/jsp/update/status.jsp"></put-attribute>
+<put-attribute name="am" value=""></put-attribute>
+</definition>
+
+<definition name="deleteTile" extends="admin">
+<put-attribute name="ab" value="/WEB-INF/jsp/delete/selectDelete.jsp"></put-attribute>
+<put-attribute name="am" value=""></put-attribute>
+</definition>
+
+<definition name="deleteStatus" extends="admin">
+<put-attribute name="ab" value="/WEB-INF/jsp/delete/deleteCheck.jsp"></put-attribute>
+<put-attribute name="am" value=""></put-attribute>
+</definition>
+
+</tiles-definitions>
